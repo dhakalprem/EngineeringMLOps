@@ -56,14 +56,19 @@ Production vs test environments
 Example from the book:
 
 ws = Workspace.from_config()
+
 model1 = Model(ws, 'support-vector-classifier')
+
 model2 = Model(ws, 'scaler')
+
 service = Model.deploy(workspace=ws,
                        name='weatherprediction',
                        models=[model1, model2],
                        inference_config=inference_config,
                        deployment_config=aciconfig)
+
 service.wait_for_deployment(show_output=True)
+
 
 
 This demonstrates:
