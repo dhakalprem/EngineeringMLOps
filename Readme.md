@@ -117,11 +117,11 @@ GPU optional but useful for DL workloads
 
 Prem Prakash Dhakal is:
 
-Senior Data Scientist & AI Engineer
+Senior Data Scientist and AI Engineer at Datacraft
 
-Tech Lead & Senior .NET Developer
+Tech Lead and Senior .NET Developer at Datacraft
 
-AI/ML/DL Learning Engineer at Datacraft
+AI/ML/DL Engineer at Datacraft
 
 12+ years industry experience
 
